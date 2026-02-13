@@ -1,0 +1,26 @@
+__pycache__/
+.venv/
+.cache/
+
+# IDE
+.idea/
+*.iml
+
+gpt2_weights/
+
+chroma_db/
+
+TP4/data/emails/
+TP4/data/cache/
+TP4/eval/
+
+sms_spam_collection/
+sms_spam_collection.zip
+
+train.csv
+test.csv
+
+TP5/runs/
+TP5/__pycache__/
+TP5/agent/__pycache__/
+TP5/agent/**/__pycache__/
